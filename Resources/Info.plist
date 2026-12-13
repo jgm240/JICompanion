@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>com.opengits.JICompanion</string>
+<key>CFBundleName</key><string>JICompanion</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleExecutable</key><string>JICompanion</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>JICompanion connects to your Garmin watch over Bluetooth to sync time and read health data.</string>
+<key>NSLocationWhenInUseUsageDescription</key><string>Your approximate location is used to fetch a weather forecast for your watch.</string>
+<key>NSLocationUsageDescription</key><string>Your approximate location is used to fetch a weather forecast for your watch.</string>
+<key>NSAppleEventsUsageDescription</key><string>Lets your watch control Music and Spotify playback and show what is playing.</string>
+<key>NSCalendarsFullAccessUsageDescription</key><string>Shows your upcoming events on your watch.</string>
+<key>NSCalendarsUsageDescription</key><string>Shows your upcoming events on your watch.</string>
+<key>CFBundleURLTypes</key><array><dict>
+<key>CFBundleURLName</key><string>com.opengits.JICompanion</string>
+<key>CFBundleURLSchemes</key><array><string>jicompanion</string></array>
+</dict></array>
+<key>UTImportedTypeDeclarations</key><array>
+<dict><key>UTTypeIdentifier</key><string>com.topografix.gpx</string>
+<key>UTTypeDescription</key><string>GPS Exchange Format</string>
+<key>UTTypeConformsTo</key><array><string>public.xml</string></array>
+<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>gpx</string></array>
+<key>public.mime-type</key><array><string>application/gpx+xml</string></array></dict></dict>
+<dict><key>UTTypeIdentifier</key><string>com.garmin.fit</string>
+<key>UTTypeDescription</key><string>Garmin FIT file</string>
+<key>UTTypeConformsTo</key><array><string>public.data</string></array>
+<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>fit</string></array></dict></dict>
+</array>
+<key>CFBundleDocumentTypes</key><array>
+<dict><key>CFBundleTypeName</key><string>GPS track</string><key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string><key>LSItemContentTypes</key><array><string>com.topografix.gpx</string></array></dict>
+<dict><key>CFBundleTypeName</key><string>Garmin FIT file</string><key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string><key>LSItemContentTypes</key><array><string>com.garmin.fit</string></array></dict>
+</array>
+<key>NSServices</key><array><dict>
+<key>NSMenuItem</key><dict><key>default</key><string>Send to Watch with JICompanion</string></dict>
+<key>NSMessage</key><string>sendToWatch</string>
+<key>NSPortName</key><string>JICompanion</string>
+<key>NSSendFileTypes</key><array><string>com.topografix.gpx</string><string>com.garmin.fit</string></array>
+</dict></array>
+<key>INAlternativeAppNames</key><array>
+<dict><key>INAlternativeAppName</key><string>JI Companion</string><key>INAlternativeAppNamePronunciationHint</key><string>jay eye companion</string></dict>
+</array>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>

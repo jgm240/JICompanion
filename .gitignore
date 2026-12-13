@@ -1,0 +1,11 @@
+.build/
+build/
+.swiftpm/
+*.xcodeproj
+.DS_Store
+# never commit pairing keys, health data or logs
+*.key
+*.log
+health.json
+activities.json
+local-archive/
